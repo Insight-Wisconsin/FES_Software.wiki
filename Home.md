@@ -1,1 +1,2 @@
-Welcome to the FES_Software wiki!
+# Welcome to the FES_Software wiki!
+**ENSURE ALL WIKI PAGES ARE WELL TITLED AND DOCUMENTED**
